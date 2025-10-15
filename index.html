@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <form>
+      <label for="fullName">Full Name</label>
+      <input
+        type="text"
+        id="fullName"
+        placeholder="Enter your Full Name"
+        required
+        value="Muhammad Akif Hussain"
+      />
+      <br /><br />
+      <label for="email">Email:</label>
+      <input
+        type="email"
+        placeholder="ahtcoders@gmail.com"
+        id="email"
+        required
+        autofocus
+      /><br /><br />
+      <label for="password">Password :</label>
+      <input
+        type="password"
+        placeholder="Enter your Password"
+        minlength="6"
+        maxlength="10"
+      />
+      <br />
+      <label for="age">Age :</label>
+      <input type="number" placeholder="Enter your Age" /> <br />
+      <label for="genders">Genders</label>
+      <input type="radio" name="gender" id="male" />
+      <label for="male">Male</label>
+      <input type="radio" name="gender" id="female" />
+      <label for="female">FeMale</label> <br />
+      <select multiple size="3">
+        <!-- <option value="">Select Your Country</option> -->
+        <option>Pakistan</option>
+        <option>UK</option>
+        <option>USA</option>
+        <option>Pakistan</option>
+      </select>
+      <br /><br />
+
+      <label for="Hobbies">Hobbies</label>
+      <input type="checkbox">
+      <label for="Reading">Reading</label>
+      <input type="checkbox">
+      <label for="Reading">Reading</label>
+      <input type="checkbox" >
+      <label for="Coding" >Coding</label>
+      <input type="checkbox" checked  >
+      <label for="Reading">Reading</label>
+      <br><br>
+      <label for="">Mobile Number</label>
+      <input type="tel" placeholder="Enter your Number">
+<br>
+<input type="datetime-local">
+<br><br>
+<input type="file" accept=".pdf"><br><br>
+<input type="color" value="#290505">
+<input type="week"><br>
+<input type="range"><br>
+<input type="url">
+
+      <textarea
+        rows="3"
+        cols="40"
+        placeholder="Enter your text here"
+      ></textarea>
+      <input type="image">
+      <button>Submit</button>
+    </form>
+  </body>
+</html>
